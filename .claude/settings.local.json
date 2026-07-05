@@ -6,7 +6,12 @@
       "Bash(docker --version)",
       "Bash(go version *)",
       "Bash(kind version *)",
-      "Bash(terraform version *)"
+      "Bash(terraform version *)",
+      "Bash(rtk make *)",
+      "Bash(rtk docker *)",
+      "Bash(open -a Docker)",
+      "Bash(docker info *)",
+      "Bash(rtk curl *)"
     ]
   }
 }
