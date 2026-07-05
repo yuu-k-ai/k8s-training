@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(rtk ls *)",
+      "Bash(docker compose *)",
+      "Bash(docker --version)",
+      "Bash(go version *)",
+      "Bash(kind version *)",
+      "Bash(terraform version *)"
+    ]
+  }
+}
